@@ -98,7 +98,7 @@ jobs:
           cache: false
 
       - name: golangci-lint
-        uses: golangci/golangci-lint-action@v9
+        uses: golangci/golangci-lint-action@v10
         with:
           # Pinned, not "latest": a new release can add rules and turn the
           # pipeline red on a commit that changed nothing.
